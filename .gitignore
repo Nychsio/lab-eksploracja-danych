@@ -1,3 +1,6 @@
 *.log
 _pycache_/ 
 .ipynb_checkpoints/.
+
+# lab 6: nie wgrywamy danych
+coin_Bitcoin.csv
