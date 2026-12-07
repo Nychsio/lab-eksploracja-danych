@@ -1,6 +1,11 @@
 *.log
-_pycache_/ 
-.ipynb_checkpoints/.
+__pycache__/
+.ipynb_checkpoints/
+.~lock.*#
 
-# lab 6: nie wgrywamy danych
+# lokalne artefakty MLflow
+mlflow.db
+mlruns/
+
+# nie wgrywamy danych
 coin_Bitcoin.csv
