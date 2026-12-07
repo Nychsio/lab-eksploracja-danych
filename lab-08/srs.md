@@ -84,7 +84,7 @@ Co trzeba zrobić:
 
 - **WF-02:** dopisać `print` z liczbą usuniętych wierszy.
 - **WF-04:** zastąpić `train_test_split` podziałem po dacie (`shuffle=False`) i połączyć `StandardScaler` z modelem w `Pipeline`.
-- **WF-06:** dopisać logowanie balanced accuracy (`balanced_accuracy_score`).
+- **WF-06:** dwa runy w `lab07-eksperyment` nie mają parametrów ani accuracy (wiersze 7 i 8 w `search_runs`) – usunąć je lub uzupełnić; dopisać logowanie balanced accuracy (`balanced_accuracy_score`).
 - **WF-07:** rejestr jest w lokalnej bazie `mlflow.db`, której nie ma w repozytorium; `run_id` trzeba brać z wyniku runu, a nie wpisywać na sztywno.
 - **WF-09:** retrenowana była regresja logistyczna, a nie model z rejestru (drzewo-3) – powtórzyć retrening na modelu z rejestru.
 - **WF-10:** dopisać funkcję, która przyjmuje jeden wiersz notowań, wykonuje to samo przygotowanie (`Pipeline` z WF-04) i wywołuje model z rejestru MLflow.
